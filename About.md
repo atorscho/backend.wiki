@@ -9,6 +9,6 @@ Main features of The Backend:
 - [[Dynamic Content and Taxonomy Types|Contents-&-Taxonomies]]: it will let you create custom content and categories, such as Articles, Pages, Categories and Tags.
 - [[Custom User and Content Fields|Custom-Fields]]
 - [[Settings and Configurations|Settings]]: there is a separate page for site configurations. _No need to touch the code!_
-- [[Extension Manager|Extension-Manager]]: you can easily install and manage extensions for The Backend.
+- [[Extension Manager|Extensions]]: you can easily install and manage extensions for The Backend.
 
 I recommend you to pass to the "[[Installation|Installation]]" page.
