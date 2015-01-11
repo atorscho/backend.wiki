@@ -1,6 +1,6 @@
 [![Articles](http://i1121.photobucket.com/albums/l510/atorscho/The%20Backend/b8e3f110-b06a-4204-a350-de9ee4f1a5ed_zps8279fbdf.png?t=1420897646)](http://i1121.photobucket.com/albums/l510/atorscho/The%20Backend/Articles_zps90856c98.png?t=1420897647)
 
-**Content Types** are used to create dynamic content. e.g. Articles are a content type with a slug `articles` which have its specific [custom fields](https://github.com/atorscho/backend/wiki/Custom-Fields#content-fields) and its own taxonomies, such as Categories and Tags.
+**Content Types** are used to create dynamic content. e.g. Articles are a content type with a slug `articles` which have its specific [[custom fields|Custom-Fields#content-fields]] and its own taxonomies, such as Categories and Tags.
 
 ## Portfolio: Practical Example
 For example, we want to create a Portfolio. We will need to have `projects` which will be all organized in two taxonomies `sites` and `templates` of `portfolio` taxonomy type.
