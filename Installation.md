@@ -20,4 +20,12 @@ Search for `providers` key and add to the end of it:
     'Atorscho\Backend\BackendServiceProvider',
     'Atorscho\Crumbs\CrumbsServiceProvider',
 
-Now you may use The Backend and also the breadcrumbs package that it uses.
+Now you may use The Backend and also the breadcrumbs package it uses.
+
+### 3. Assets
+You must also publish package's assets files to your `public` folder, simply run: `php artisan asset:publish atorscho/backend`.
+
+### 4. Install The Backend
+The last step, run `php artisan backend:install -s` ('-s' for sample content) to run all migrations, seeds, settings but also to create a super-admin.
+
+If everything goes well (I hope so!), you have just successfully installed The Backend!
