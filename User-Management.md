@@ -31,9 +31,3 @@ You can also check for access permissions for a specific user:
 
     if (!$user->can('deleteUsers') && !$user->in('admins'))
         return Redirect::back();
-
-## Custom User Fields
-
-[![User Fields](http://i1121.photobucket.com/albums/l510/atorscho/The%20Backend/dd057d07-999c-4dc5-b15d-f8c9935a3714_zps1be87f1a.png?t=1420890275)](http://i1121.photobucket.com/albums/l510/atorscho/The%20Backend/UserFields_zps7bb755c0.png)
-
-The Custom Field system lets 
