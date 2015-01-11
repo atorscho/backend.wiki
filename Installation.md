@@ -28,4 +28,9 @@ You must also publish package's assets files to your `public` folder, simply run
 ### 4. Install The Backend
 The last step, run `php artisan backend:install -s` ('-s' for sample content) to run all migrations, seeds, settings but also to create a super-admin.
 
+#### 4.1 Authentication Model
+To be able to use Backend's User Model as the Authentication Model, you must change the `model` key in `app/config/auth.php` to:
+
+    'model' => 'Atorscho\Backend\Models\User',
+
 If everything goes well (I hope so!), you have just successfully installed The Backend!
