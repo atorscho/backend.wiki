@@ -1,23 +1,31 @@
 Contents of the Backend Wiki:
 
-1. [About](https://github.com/atorscho/backend/wiki/About)
-2. [Installation](https://github.com/atorscho/backend/wiki/Installation)
-    1. [Requirements](https://github.com/atorscho/backend/wiki/Installation#1-requirements)
-        1. [Recommandations](https://github.com/atorscho/backend/wiki/Installation#11-recommandations)
-    2. [Service Providers](https://github.com/atorscho/backend/wiki/Installation#2-service-providers)
-    3. [Assets](https://github.com/atorscho/backend/wiki/Installation#3-assets)
-    4. [Install The Backend](https://github.com/atorscho/backend/wiki/Installation#4-install-the-backend)
-    5. [Authentication Model](https://github.com/atorscho/backend/wiki/Installation#41-authentication-model)
-3. [User Management](https://github.com/atorscho/backend/wiki/User-Management)
-    1. [Groups & Permissions](https://github.com/atorscho/backend/wiki/User-Management#groups--permissions)
-    2. [Groups](https://github.com/atorscho/backend/wiki/User-Management#groups)
-    3. [Permissions](https://github.com/atorscho/backend/wiki/User-Management#groups)
-        1. [Check access permissions](https://github.com/atorscho/backend/wiki/User-Management#check-access-permissions)
-            1. [Access by group: `in()`](https://github.com/atorscho/backend/wiki/User-Management#access-by-group-in)
-            2. [Access by permission: `can()`](https://github.com/atorscho/backend/wiki/User-Management#access-by-permission-can)
-            3. [Model methods: `->in()` & `->can()`](https://github.com/atorscho/backend/wiki/User-Management#model-methods--in---can)
-4. [Custom Fields](https://github.com/atorscho/backend/wiki/Custom-Fields)
-    1. [User Fields](https://github.com/atorscho/backend/wiki/Custom-Fields#user-fields)
-    2. [Content Fields](https://github.com/atorscho/backend/wiki/Custom-Fields#content-fields)
-5. [Settings](https://github.com/atorscho/backend/wiki/Settings)
-    1. [Usage](https://github.com/atorscho/backend/wiki/Settings#usage)
+1. [[About|About]]
+2. [[Installation|Installation]]
+    1. [[Requirements|Installation#1-requirements]]
+        1. [[Recommandations|Installation#11-recommandations]]
+    2. [[Service Providers|Installation#2-service-providers]]
+    3. [[Assets|Installation#3-assets]]
+    4. [[Install The Backend|Installation#4-install-the-backend]]
+    5. [[Authentication Model|Installation#41-authentication-model]]
+3. [[User Management|User-Management]]
+    1. [[Groups & Permissions|User-Management#groups--permissions]]
+    2. [[Groups|User-Management#groups]]
+    3. [[Permissions|User-Management#groups]]
+        1. [[Check access permissions|User-Management#check-access-permissions]]
+            1. [[Access by group: `in()`|User-Management#access-by-group-in]]
+            2. [[Access by permission: `can()`|User-Management#access-by-permission-can]]
+            3. [[Model methods: `->in()` & `->can()`|User-Management#model-methods--in---can]]
+4. [[Contents & Taxonomies|Contents-&-Taxonomies]]
+    1. [[Portfolio: Practical Example|Contents-&-Taxonomies#portfolio-practical-example]]
+        1. [[Taxonomies & Taxonomy Types|Contents-&-Taxonomies#taxonomies--taxonomy-types]]
+        2. [[Contents, Content Fields & Content Types|Contents-&-Taxonomies#contents-content-fields--content-types]]
+5. [[Custom Fields|Custom-Fields]]
+    1. [[User Fields|Custom-Fields#user-fields]]
+    2. [[Content Fields|Custom-Fields#content-fields]]
+6. [[Settings|Settings]]
+    1. [[Usage|Settings#usage]]
+7. Extensions
+8. [Templating][1]
+9. [Flash Messages]
+10. [Helper Functions]
