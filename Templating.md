@@ -15,5 +15,8 @@ For this simply insert this into your view: `{{ Template::pageParams('Per Page',
 - The second parameter is the key used in URI: `/admin/articles?perPage=20`.
 - The last parameter, as you might guess, is an array of parameters. If you want to have a translated string, write it like this: `['key' => trans('file.key'), 'anotherKey' => trans('file.key2')]`. This way the value in URI will stay in latin lowercase letters, but in HTML will be capitalized and translated (if needed).
 
-**Note!**
+**Note**
 Since `perPage` parameter is often used, simply put this in your view: `{{ Template::perPageRecordsParams() }}`. It does exactly the same thing.
+
+**Another Note**
+If you need to specify parameters to the title, replace the first parameter with `['perPage', 'paramKey' => 'Param Value']`. It pulls the first value out of the array and uses it as a title, and the rest of it as an array of parameters. Exactly what is needed.
