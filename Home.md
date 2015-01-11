@@ -25,7 +25,7 @@ Contents of the Backend Wiki:
     2. [[Content Fields|Custom-Fields#content-fields]]
 6. [[Settings|Settings]]
     1. [[Usage|Settings#usage]]
-7. Extensions
+7. [[Extensions|Extension-Manager]]
 8. [Templating][1]
 9. [Flash Messages]
 10. [Helper Functions]
