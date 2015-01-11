@@ -1,7 +1,7 @@
 The **installation** of The Backend is very easy. You will only need to update several files and then run an artisan command to complete the process.
 
 ### 1. Requirements
-You need to add a new dependency to your `composer.json` file. Just run `composer require "atorscho/backend:~1.0"`. Everything else will be held by the Composer.
+You need to add a new dependency to your `composer.json` file. Just run `composer require "atorscho/backend:~1.0.0"`. Everything else will be held by the Composer.
 
 #### 1.1 Recommandations
 I use a couple of very useful but not necessary packages to simplify the development.
