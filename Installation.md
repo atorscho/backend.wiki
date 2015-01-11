@@ -1,0 +1,23 @@
+The **installation** of The Backend is very easy. You will only need to update several files and then run an artisan command to complete the process.
+
+### 1. Requirements
+You need to add a new dependency to your `composer.json` file. Just run `composer require "atorscho/backend:~1.0"`. Everything else will be held by the Composer.
+
+#### 1.1 Recommandations
+I use a couple of very useful but not necessary packages to simplify the development.
+
+    "way/generators": "~2.0",
+    "barryvdh/laravel-ide-helper": "~1.11"
+
+The first one is a very popular [generator by Jeffrey Way](https://github.com/JeffreyWay/Laravel-4-Generators). It lets escape the routine of creating controllers, migrations, models etc.
+The second one is a useful [package for IDE users](https://github.com/barryvdh/laravel-ide-helper) (PhpStorm, Sublime Text, NetBeans and others) which will adjust the autocompletion feature. I highly recommend you to start using it.
+
+### 2. Service Providers
+In order to make The Backend work, do not forget about adding the Service Providers to your `app/config/app.php` file.
+
+Search for `providers` key and add to the end of it:
+
+    'Atorscho\Backend\BackendServiceProvider',
+    'Atorscho\Crumbs\CrumbsServiceProvider',
+
+Now you may use The Backend and also the breadcrumbs package that it uses.
