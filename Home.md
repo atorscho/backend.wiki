@@ -19,3 +19,5 @@ Contents of the Backend Wiki:
 4. [Custom Fields](https://github.com/atorscho/backend/wiki/Custom-Fields)
     1. [User Fields](https://github.com/atorscho/backend/wiki/Custom-Fields#user-fields)
     2. [Content Fields](https://github.com/atorscho/backend/wiki/Custom-Fields#content-fields)
+5. [Settings](https://github.com/atorscho/backend/wiki/Settings)
+    1. [Usage](https://github.com/atorscho/backend/wiki/Settings#usage)
