@@ -5,10 +5,10 @@
 This package will let you administrate your site with ease.
 
 Main features of The Backend:
-- [User Management](https://github.com/atorscho/backend/wiki/User-Management)
+- [[User Management|User-Management]]
 - Dynamic Content and Taxonomy Types: it will let you create custom content and categories, such as Articles, Pages, Categories and Tags.
-- [Custom User and Content Fields](https://github.com/atorscho/backend/wiki/Custom-Fields)
-- [Settings and Configurations](https://github.com/atorscho/backend/wiki/Settings): there is a separate page for site configurations. _No need to touch the code!_
+- [[Custom User and Content Fields|Custom-Fields]]
+- [[Settings and Configurations|Settings]]: there is a separate page for site configurations. _No need to touch the code!_
 - Extension Manager: you can easily install and manage extensions for The Backend.
 
-I recommend you to pass to the "[Installation](https://github.com/atorscho/backend/wiki/Installation)" page.
+I recommend you to pass to the "[[Installation|Installation]]" page.
