@@ -6,7 +6,7 @@ This package will let you administrate your site with ease.
 
 Main features of The Backend:
 - [[User Management|User-Management]]
-- Dynamic Content and Taxonomy Types: it will let you create custom content and categories, such as Articles, Pages, Categories and Tags.
+- [[Dynamic Content and Taxonomy Types|Contents-&-Taxonomies]]: it will let you create custom content and categories, such as Articles, Pages, Categories and Tags.
 - [[Custom User and Content Fields|Custom-Fields]]
 - [[Settings and Configurations|Settings]]: there is a separate page for site configurations. _No need to touch the code!_
 - Extension Manager: you can easily install and manage extensions for The Backend.
