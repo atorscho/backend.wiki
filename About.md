@@ -2,4 +2,10 @@
 
 **The Backend** is a completely standalone package for the Laravel 4.2 Framework with its unique and useful features.
 
-You can easily manage users and their groups, articles, pages, categories, tags and much more.
+This package will let you administrate your site with ease.
+
+Main features of The Backend:
+- User Group and Permission Management
+- Dynamic Content and Taxonomy Types: it will let you create custom content and categories, such as Articles, Pages, Categories and Tags.
+- Settings and Configurations: there is a separate page for site configurations. _No need to touch the code!_
+- Extension Manager: you can easily install and manage extensions for The Backend.
