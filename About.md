@@ -11,4 +11,4 @@ Main features of The Backend:
 - [[Settings and Configurations|Settings]]: there is a separate page for site configurations. _No need to touch the code!_
 - [[Extension Manager|Extensions]]: you can easily install and manage extensions for The Backend.
 
-I recommend you to pass to the "[[Installation|Installation]]" page.
+I was inspired by WordPress, IPB and Craft for some features and ideas.
