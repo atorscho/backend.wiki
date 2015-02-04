@@ -27,7 +27,9 @@ The function accepts one parameter: permission handle or permission ID.
 ##### Model methods: `->in()` & `->can()`
 You can also check for access permissions for a specific user:
 
-    $user = User::find(1);
+```php
+$user = User::find(1);
 
-    if (!$user->can('deleteUsers') && !$user->in('admins'))
-        return Redirect::back();
+if (!$user->can('deleteUsers') && !$user->in('admins'))
+    return Redirect::back();
+```
