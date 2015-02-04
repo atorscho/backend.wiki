@@ -10,23 +10,25 @@ Next fill the properties with relevant information.
 
 An example:
 
-    class MessengerExtension extends Atorscho\Backend\Extensions\Extension {
+```php
+class MessengerExtension extends Atorscho\Backend\Extensions\Extension {
 
-        protected $enabled = true;
+    protected $enabled = true;
 
-        protected $name = 'Messenger';
+    protected $name = 'Messenger';
 
-        protected $service = 'Vendor\Package\MessengerServiceProvider';
+    protected $service = 'Vendor\Package\MessengerServiceProvider';
 
-        protected $uri = 'messenger';
+    protected $uri = 'messenger';
 
-        protected $route = 'messenger.index';
+    protected $route = 'messenger.index';
 
-        protected $icon = 'envelope';
+    protected $icon = 'envelope';
 
-        protected $settings = 'messenger';
+    protected $settings = 'messenger';
 
-    }
+}
+```
 
 This will automatically add your extension to the `$extensions` variable available in all views.
 
