@@ -16,10 +16,14 @@ Let's take the first setting as an example. Its structure:
 
 To use a setting in a controller or a view, simply use the `getSetting()` function.
 
-    <title>User Profile « Users « Backend</title>
+```html
+<title>User Profile « Users « Backend</title>
+```
 
 can be rewritten to
 
-    <title>User Profile « Users « {{ getSetting('siteName') }}</title>
+```html
+<title>User Profile « Users « {{ getSetting('siteName') }}</title>
+```
 
 This way you keep it dynamic and configurable. Feel free to propose new settings for better configuration.
