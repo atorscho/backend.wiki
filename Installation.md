@@ -6,8 +6,10 @@ You need to add a new dependency to your `composer.json` file. Just run `compose
 #### 1.1 Recommandations
 I use a couple of very useful but not necessary packages to simplify the development.
 
-    "way/generators": "~2.0",
-    "barryvdh/laravel-ide-helper": "~1.11"
+```json
+"way/generators": "~2.0",
+"barryvdh/laravel-ide-helper": "~1.11"
+```
 
 The first one is a very popular [generator by Jeffrey Way](https://github.com/JeffreyWay/Laravel-4-Generators). It lets escape the routine of creating controllers, migrations, models etc.
 The second one is a useful [package for IDE users](https://github.com/barryvdh/laravel-ide-helper) (PhpStorm, Sublime Text, NetBeans and others) which will adjust the autocompletion feature. I highly recommend you to start using it.
@@ -17,8 +19,10 @@ In order to make The Backend work, do not forget about adding the Service Provid
 
 Search for `providers` key and add to the end of it:
 
-    'Atorscho\Backend\BackendServiceProvider',
-    'Atorscho\Crumbs\CrumbsServiceProvider',
+```php
+'Atorscho\Backend\BackendServiceProvider',
+'Atorscho\Crumbs\CrumbsServiceProvider',
+```
 
 Now you may use The Backend and also the breadcrumbs package it uses.
 
@@ -31,6 +35,8 @@ The last step, run `php artisan backend:install -s` ('-s' for sample content) to
 #### 4.1 Authentication Model
 To be able to use Backend's User Model as the Authentication Model, you must change the `model` key in `app/config/auth.php` to:
 
-    'model' => 'Atorscho\Backend\Models\User',
+```php
+'model' => 'Atorscho\Backend\Models\User',
+```
 
 If everything goes well (I hope so!), you have just successfully installed The Backend!
