@@ -10,16 +10,22 @@ All of them output a Twitter Bootstrap alert with corresponding color-scheme.
 
 Instead of writing
 
-    return Redirect::back()->with('success', 'You have successfully logged in.');
+```php
+return Redirect::back()->with('success', 'You have successfully logged in.');
+```
 
 you can write
 
-    Flash::success('You have successfully logged in.')
-    return Redirect::back();
+```php
+Flash::success('You have successfully logged in.')
+return Redirect::back();
+```
 
 or
 
-    Flash::success('loggedIn')
-    return Redirect::back();
+```php
+Flash::success('loggedIn')
+return Redirect::back();
+```
 
 If you have a lang key `loggedIn` in `labels.php` file, otherwise it echoes an alert with the parameter string as it is.
